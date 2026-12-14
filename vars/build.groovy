@@ -6,7 +6,7 @@ def call(String mvnaction) {
                     }
               else if ("${mvnaction}" == "Compile")
                     {
-                    sh "mvn clean compile"
+                    sh "mvn compile"
                     }
                else if ("${mvnaction}" == "Test")
                     {
@@ -18,7 +18,7 @@ def call(String mvnaction) {
                     }
                 else if ("${mvnaction}" == "Build")
                     {
-                    sh "mvn clean package"
+                    sh "mvn package"
                     }
                 else if ("${mvnaction}" == "Review")
                     {
